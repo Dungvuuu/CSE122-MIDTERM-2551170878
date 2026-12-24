@@ -16,12 +16,22 @@
 }
 #hero .container { position: relative; } 
 #hero h1, #hero .lead { max-width: 580px; }
-
 .btn-brown { background: #97400b; color: white; font-weight: bold; }
 .btn-brown:hover { background: #48240f; color: white; }
 html { scroll-behavior: smooth; } 
-
 .section-title { text-align: center; color: #48240f; margin-bottom: 24px; }
 .card { border: 1px solid #ddd; border-radius: 12px; overflow: hidden; }
 .product-img { width: 100%; height: 210px; object-fit: contain; }
 .price { color: #97400b; font-weight: bold; font-size: 1.25rem; }
+.order-area { background: #fff8ef; }
+.box { height: 100%; background: white; border: 1px solid #ddd; border-radius: 12px; padding: 22px; }
+footer { background: #48240f; color: white; }
+footer a { color: white; text-decoration: none; }
+header { border-bottom: 1px solid #ddd; }
+.logo { width: 200px; }
+nav a, .cart-link { color: #212529; text-decoration: none; font-weight: bold; }
+nav a:hover, nav a.active { color: #97400b; }
+nav a.active { border-bottom: 3px solid #97400b; }
+.cart-link { border: 1px solid #ddd; border-radius: 8px; padding: 8px 14px; }
+.cart-count { display: inline-block; min-width: 24px; text-align: center; background: #97400b; color: white; border-radius: 12px; }
+.thumb { width: 45px; height: 40px; object-fit: contain; }
